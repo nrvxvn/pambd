@@ -1,6 +1,6 @@
 /**
  * pambd.c - A small pam backdoor.
- * Federico Fazzi <eurialo@deftcode.ninja>
+ * Federico Fazzi <nrvxvn@undetectd.org>
  * 
  * This trick shows you how to create a PAM module backdoor that 
  * allows to execute an user login with your own custom password.
